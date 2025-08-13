@@ -20,8 +20,8 @@ Run the executable on your computer to launch a local web server. Then, open the
 
 ```bash
 # Clone your repository
-git clone https://github.com/yourusername/mikeflix-retro-filters.git
-cd mikeflix-retro-filters
+git clone https://github.com/mikeglibrary/retro-era-video-filters
+cd retro-era-video-filters
 
 # Create virtual environment
 python -m venv venv
