@@ -1,6 +1,6 @@
 # Retro Video Filter App
 
-##Why I Built This
+## Why I Built This
 I wanted a simple way to apply retro video filters to my iPhone videos, but most iPhone apps I found required monthly or yearly subscriptions. So, I decided to build my own, open-source app in Python.
 
 ## How It Works
